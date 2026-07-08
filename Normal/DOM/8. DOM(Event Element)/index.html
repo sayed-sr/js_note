@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="redbg">This is a Div</div>
+    
+
+    <!-- inline event handler , not good for big project's -->
+    <button onclick="alert('I was clicked');"> 1st Button</button> 
+    <!-- // need to use  ''   not " " -->
+
+<button onclick="alert('I was clicked'); alert('I was clicked twice');"> 2nd button</button> 
+
+<button class="trBtn" onclick="console.log('I was clicked')" ondblclick="console.log('I was clicked twice')"> 3rd button</button> 
+
+
+<button class="fourBtn">4th button</button>
+
+<button class="fiveBtn">5th button</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
